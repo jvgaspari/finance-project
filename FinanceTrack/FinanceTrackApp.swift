@@ -1,17 +1,14 @@
-//
-//  FinanceTrackApp.swift
-//  FinanceTrack
-//
-//  Created by Dev José on 11/11/25.
-//
-
 import SwiftUI
 
 @main
 struct FinanceTrackApp: App {
+    @StateObject private var expenseViewModel = ExpenseListViewModel()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationView {
+                ExpenseListView(viewModel: expenseViewModel)
+            }
         }
     }
 }
