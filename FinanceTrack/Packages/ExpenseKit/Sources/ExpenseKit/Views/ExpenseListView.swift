@@ -1,12 +1,14 @@
 import SwiftUI
 import CoreKit
 
-struct ExpenseListView: View {
-    @ObservedObject var viewModel: ExpenseListViewModel
+public struct ExpenseListView: View {
+    @StateObject private var viewModel = ExpenseListViewModel()
     @State private var title = ""
     @State private var amount = ""
 
-    var body: some View {
+    public init() {}
+
+    public var body: some View {
         VStack {
             HStack {
                 TextField("Descrição", text: $title)
@@ -39,5 +41,8 @@ struct ExpenseListView: View {
             }
         }
         .navigationTitle("Despesas")
+        .onAppear {
+            viewModel.loadExpenses()
+        }
     }
 }
