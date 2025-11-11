@@ -6,13 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		96091C302EC3B7B4007B7533 /* CoreKit in Frameworks */ = {isa = PBXBuildFile; productRef = 96091C2F2EC3B7B4007B7533 /* CoreKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		96091B872EC3A842007B7533 /* FinanceTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FinanceTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		96091C2C2EC3B3FC007B7533 /* Exceptions for "FinanceTrack" folder in "FinanceTrack" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Packages/CoreKit,
+			);
+			target = 96091B862EC3A842007B7533 /* FinanceTrack */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		96091B892EC3A842007B7533 /* FinanceTrack */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				96091C2C2EC3B3FC007B7533 /* Exceptions for "FinanceTrack" folder in "FinanceTrack" target */,
+			);
 			path = FinanceTrack;
 			sourceTree = "<group>";
 		};
@@ -23,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				96091C302EC3B7B4007B7533 /* CoreKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +51,7 @@
 			isa = PBXGroup;
 			children = (
 				96091B892EC3A842007B7533 /* FinanceTrack */,
+				96091C2E2EC3B7B4007B7533 /* Frameworks */,
 				96091B882EC3A842007B7533 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +62,13 @@
 				96091B872EC3A842007B7533 /* FinanceTrack.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		96091C2E2EC3B7B4007B7533 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +91,7 @@
 			);
 			name = FinanceTrack;
 			packageProductDependencies = (
+				96091C2F2EC3B7B4007B7533 /* CoreKit */,
 			);
 			productName = FinanceTrack;
 			productReference = 96091B872EC3A842007B7533 /* FinanceTrack.app */;
@@ -94,6 +121,8 @@
 			);
 			mainGroup = 96091B7E2EC3A842007B7533;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 96091B882EC3A842007B7533 /* Products */;
 			projectDirPath = "";
@@ -345,6 +374,13 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		96091C2F2EC3B7B4007B7533 /* CoreKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoreKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 96091B7F2EC3A842007B7533 /* Project object */;
 }

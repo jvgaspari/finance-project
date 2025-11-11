@@ -1,5 +1,6 @@
 import Foundation
 import Combine
+import CoreKit
 
 @MainActor
 final class ExpenseListViewModel: ObservableObject {

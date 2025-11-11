@@ -1,4 +1,5 @@
 import SwiftUI
+import CoreKit
 
 struct ExpenseListView: View {
     @ObservedObject var viewModel: ExpenseListViewModel
