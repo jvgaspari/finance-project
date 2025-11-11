@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		96091C302EC3B7B4007B7533 /* CoreKit in Frameworks */ = {isa = PBXBuildFile; productRef = 96091C2F2EC3B7B4007B7533 /* CoreKit */; };
 		96091C892EC3BDBE007B7533 /* ExpenseKit in Frameworks */ = {isa = PBXBuildFile; productRef = 96091C882EC3BDBE007B7533 /* ExpenseKit */; };
+		96091CC42EC3CA66007B7533 /* SharedUI in Frameworks */ = {isa = PBXBuildFile; productRef = 96091CC32EC3CA66007B7533 /* SharedUI */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -21,6 +22,7 @@
 			membershipExceptions = (
 				Packages/CoreKit,
 				Packages/ExpenseKit,
+				Packages/SharedUI,
 			);
 			target = 96091B862EC3A842007B7533 /* FinanceTrack */;
 		};
@@ -42,6 +44,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				96091CC42EC3CA66007B7533 /* SharedUI in Frameworks */,
 				96091C892EC3BDBE007B7533 /* ExpenseKit in Frameworks */,
 				96091C302EC3B7B4007B7533 /* CoreKit in Frameworks */,
 			);
@@ -96,6 +99,7 @@
 			packageProductDependencies = (
 				96091C2F2EC3B7B4007B7533 /* CoreKit */,
 				96091C882EC3BDBE007B7533 /* ExpenseKit */,
+				96091CC32EC3CA66007B7533 /* SharedUI */,
 			);
 			productName = FinanceTrack;
 			productReference = 96091B872EC3A842007B7533 /* FinanceTrack.app */;
@@ -387,6 +391,10 @@
 		96091C882EC3BDBE007B7533 /* ExpenseKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = ExpenseKit;
+		};
+		96091CC32EC3CA66007B7533 /* SharedUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SharedUI;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
