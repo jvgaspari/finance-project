@@ -1,0 +1,49 @@
+---
+
+## ⚙️ **.gitignore**
+```gitignore
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.xcscmblueprint
+xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.swiftpm/xcode/xcshareddata/
+.swiftpm/xcode/xcuserdata/
+
+# macOS
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# User data
+*.swp
+*.swo
+
+# IDE integrations
+.idea/
+.vscode/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+
+# Test artifacts
+*.gcno
+*.gcda
+
+# Archives
+*.xcarchive
+
+# Firebase / Secrets
+GoogleService-Info.plist
+.env
