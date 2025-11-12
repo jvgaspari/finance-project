@@ -47,3 +47,18 @@ fastlane/screenshots/**/*.png
 # Firebase / Secrets
 GoogleService-Info.plist
 .env
+
+# Swift Package Manager local metadata
+.swiftpm/xcode/
+**/.swiftpm/xcode/
+**/.swiftpm/xcode/xcuserdata/
+**/.swiftpm/xcode/xcshareddata/
+**/.swiftpm/xcode/xcuserdata/**
+
+# Xcode user data inside packages
+**/xcuserdata/
+**/xcuserdata/**
+
+# Scheme management (auto-generated)
+**/xcschemes/*
+**/xcschemes/xcschememanagement.plist
